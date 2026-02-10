@@ -1,0 +1,593 @@
+buyer_id,buyer_name,country,hs_code,years_active,response_rate,company_age
+B001,CrossWay Traders,Bangladesh,6109,3,0.72,6
+B002,Crown Global Trading,Bangladesh,6109,3,0.83,8
+B003,BlueAnchor Commerce,Bangladesh,6109,3,0.89,5
+B004,PioneerGate Commerce,Bangladesh,6109,3,0.67,14
+B005,Legacy Import Co,Bangladesh,6109,3,0.92,3
+B006,GoldenBridge Imports,Bangladesh,6109,3,0.91,11
+B007,Bridgeway Imports,Bangladesh,6109,3,0.93,4
+B008,TradeVista Solutions,Bangladesh,6109,3,0.78,14
+B009,BluePeak Imports,Bangladesh,6109,3,0.68,10
+B010,HorizonGate Imports,Bangladesh,6109,3,0.65,6
+B011,BluePeak Imports,Bangladesh,6109,3,0.72,11
+B012,Infinity Global Ltd,Bangladesh,6109,3,0.73,4
+B013,Infinity Global Ltd,Bangladesh,6109,3,0.92,15
+B014,HorizonLine Imports,Bangladesh,6109,3,0.89,10
+B015,Starline Imports,Bangladesh,6109,3,0.88,16
+B016,SilverLine Trading,Bangladesh,6109,3,0.67,18
+B017,NorthStar Imports,Bangladesh,6109,3,0.82,12
+B018,GlobalTrade Corp,Bangladesh,6109,3,0.79,7
+B019,TerraNova Trading,Bangladesh,6109,3,0.7,13
+B020,Universal Merchants,Bangladesh,6109,3,0.65,19
+B021,Atlas Trade Group,Bangladesh,6109,3,0.84,8
+B022,WorldPrime Traders,Bangladesh,6109,3,0.69,20
+B023,CrestPoint Commerce,Bangladesh,6109,3,0.75,5
+B024,Northway Global,Bangladesh,6109,3,0.67,11
+B025,OpenGate Traders,Bangladesh,6109,3,0.67,6
+B026,TrueWave Commerce,Bangladesh,6109,3,0.67,10
+B027,OpenGate Traders,Bangladesh,6109,3,0.82,11
+B028,PrimeRoute Traders,Bangladesh,6109,3,0.86,15
+B029,PioneerGate Commerce,Bangladesh,6109,3,0.79,6
+B030,Atlas Trade Group,Bangladesh,6109,3,0.83,9
+B031,MarketLine Global,Bangladesh,6109,3,0.94,19
+B032,TradeNova International,Bangladesh,6109,3,0.87,18
+B033,Summit Global Trading,Bangladesh,6109,3,0.85,17
+B034,SilkRoute Traders,Bangladesh,6109,3,0.81,12
+B035,AtlasWay Imports,Bangladesh,6109,3,0.71,5
+B036,ClearPath Imports,Bangladesh,6109,3,0.85,10
+B037,TradeNova International,Bangladesh,6109,3,0.72,5
+B038,WorldPrime Traders,Bangladesh,6109,3,0.85,15
+B039,TradeFront Solutions,Bangladesh,6109,3,0.72,3
+B040,GlobalReach Traders,Bangladesh,6109,3,0.89,18
+B041,GlobalSpan Traders,Bangladesh,6109,3,0.7,15
+B042,TradeNova International,Bangladesh,6109,3,0.73,8
+B043,ClearPath Imports,Bangladesh,6109,3,0.73,8
+B044,UnityGate Trading,Bangladesh,6109,3,0.82,4
+B045,Universal Merchants,Bangladesh,6109,3,0.8,11
+B046,GlobalTrack Traders,Bangladesh,6109,3,0.65,10
+B047,BridgePoint Imports,Bangladesh,6109,3,0.7,15
+B048,Nova Trade Solutions,Bangladesh,6109,3,0.76,9
+B049,TerraNova Trading,Bangladesh,6109,3,0.77,6
+B050,VentureTrade Corp,Bangladesh,6109,3,0.71,9
+B051,GlobalReach Traders,Bangladesh,6109,3,0.91,5
+B052,Zenith Imports,Bangladesh,6109,3,0.92,8
+B053,PrimeWorld Commerce,Bangladesh,6109,3,0.68,4
+B054,Summit Global Trading,Bangladesh,6109,3,0.86,6
+B055,PioneerGate Commerce,Bangladesh,6109,3,0.67,12
+B056,Universal Merchants,Bangladesh,6109,3,0.67,6
+B057,Crown Global Trading,Bangladesh,6109,3,0.75,10
+B058,GlobalEdge Commerce,Bangladesh,6109,3,0.81,13
+B059,Legacy Import Co,Bangladesh,6109,3,0.67,8
+B060,TradeVista Solutions,Bangladesh,6109,3,0.87,5
+B061,PioneerGate Commerce,Bangladesh,6109,3,0.77,18
+B062,TrueNorth Trading,Bangladesh,6109,3,0.72,5
+B063,BlueWave Commerce,Bangladesh,6109,3,0.79,7
+B064,TradeVista Solutions,Bangladesh,6109,3,0.85,19
+B065,TrueNorth Trading,Bangladesh,6109,3,0.66,20
+B066,Starline Imports,Bangladesh,6109,3,0.78,17
+B067,Coastline Commerce,Bangladesh,6109,3,0.77,3
+B068,SilkRoute Traders,Bangladesh,6109,3,0.81,8
+B069,BlueRoute Imports,Bangladesh,6109,3,0.74,6
+B070,MarketLine Global,Bangladesh,6109,3,0.91,5
+B071,Harbor Global Traders,Bangladesh,6109,3,0.69,10
+B072,Atlas Trade Group,Bangladesh,6109,3,0.75,4
+B073,GlobalSpan Traders,Bangladesh,6109,3,0.94,15
+B074,OpenSea Commerce,Bangladesh,6109,3,0.68,13
+B075,BridgePoint Imports,Bangladesh,6109,3,0.72,9
+B076,TrueNorth Trading,Bangladesh,6109,3,0.9,9
+B077,WorldPrime Traders,Bangladesh,6109,3,0.89,4
+B078,Prime Imports Ltd,Bangladesh,6109,3,0.86,8
+B079,Nova Trade Solutions,Bangladesh,6109,3,0.93,13
+B080,MarketLine Global,Bangladesh,6109,3,0.74,5
+B081,ClearPath Imports,Bangladesh,6109,3,0.69,12
+B082,CargoPoint Imports,Bangladesh,6109,3,0.69,10
+B083,Universal Merchants,Bangladesh,6109,3,0.9,14
+B084,EverRise Trading,Bangladesh,6109,3,0.66,4
+B085,NorthStar Imports,Bangladesh,6109,3,0.93,11
+B086,Union Global Traders,Bangladesh,6109,3,0.69,6
+B087,TradeAxis Corp,Bangladesh,6109,3,0.78,10
+B088,Continental Merchants,Bangladesh,6109,3,0.82,3
+B089,HorizonLine Imports,Bangladesh,6109,3,0.87,11
+B090,PrimeRoute Traders,Bangladesh,6109,3,0.82,6
+B091,HorizonLine Imports,Bangladesh,6109,3,0.67,15
+B092,MetroLink Commerce,Bangladesh,6109,3,0.77,3
+B093,Bridgeway Imports,Bangladesh,6109,3,0.7,8
+B094,PrimeWorld Commerce,Bangladesh,6109,3,0.91,8
+B095,TradeFlow International,Bangladesh,6109,3,0.78,4
+B096,WorldAxis Traders,Bangladesh,6109,3,0.81,6
+B097,Summit Global Trading,Bangladesh,6109,3,0.75,17
+B098,TrueNorth Trading,Bangladesh,6109,3,0.76,6
+B099,TradeCraft Global,Bangladesh,6109,3,0.85,5
+B100,Metro Import Co,Bangladesh,6109,3,0.79,17
+B101,PrimeWorld Commerce,Bangladesh,6109,3,0.71,13
+B102,Prime Imports Ltd,Bangladesh,6109,3,0.78,15
+B103,BlueWave Commerce,Bangladesh,6109,3,0.82,4
+B104,TradeFront Solutions,Bangladesh,6109,3,0.87,15
+B105,GlobalTrack Traders,Bangladesh,6109,3,0.69,17
+B106,BlueRoute Imports,Bangladesh,6109,3,0.75,17
+B107,TradeCraft Global,Bangladesh,6109,3,0.71,5
+B108,Frontier Trade Group,Bangladesh,6109,3,0.66,10
+B109,TradeVista Solutions,Bangladesh,6109,3,0.92,3
+B110,PioneerGate Commerce,Bangladesh,6109,3,0.74,18
+B111,Falcon Global Trade,Bangladesh,6109,3,0.84,10
+B112,IronGate Imports,Bangladesh,6109,3,0.85,11
+B113,AtlasBridge Commerce,Bangladesh,6109,3,0.93,4
+B114,TradeCraft Global,Bangladesh,6109,3,0.74,16
+B115,PioneerGate Commerce,Bangladesh,6109,3,0.74,5
+B116,TransWorld Imports,Bangladesh,6109,3,0.75,7
+B117,CrossBorder Commerce,Bangladesh,6109,3,0.93,10
+B118,CrestPoint Commerce,Bangladesh,6109,3,0.83,20
+B119,PrimeGate Traders,Bangladesh,6109,3,0.67,9
+B120,TerraNova Trading,Bangladesh,6109,3,0.89,12
+B121,Zenith Imports,Bangladesh,6109,3,0.87,4
+B122,SilverLine Trading,Bangladesh,6109,3,0.87,18
+B123,EverRise Trading,Bangladesh,6109,3,0.68,13
+B124,TradeAxis Corp,Bangladesh,6109,3,0.89,7
+B125,Zenith Imports,Bangladesh,6109,3,0.68,7
+B126,Keystone Merchants,Bangladesh,6109,3,0.89,17
+B127,MarketBridge Global,Bangladesh,6109,3,0.67,11
+B128,Polaris Commerce,Bangladesh,6109,3,0.7,10
+B129,TradeNest Global,Bangladesh,6109,3,0.67,18
+B130,BlueWave Commerce,Bangladesh,6109,3,0.94,6
+B131,TradeHub International,Bangladesh,6109,3,0.73,18
+B132,GoldLeaf Imports,Bangladesh,6109,3,0.85,14
+B133,BlueRoute Imports,Bangladesh,6109,3,0.87,20
+B134,Horizon Merchants,Bangladesh,6109,3,0.86,3
+B135,GlobalReach Traders,Bangladesh,6109,3,0.9,6
+B136,SilkRoute Traders,Bangladesh,6109,3,0.85,14
+B137,Gateway Global Imports,Bangladesh,6109,3,0.92,12
+B138,OmniTrade Solutions,Bangladesh,6109,3,0.83,14
+B139,MarketLine Global,Bangladesh,6109,3,0.67,6
+B140,AtlasWay Imports,Bangladesh,6109,3,0.84,9
+B141,OmniTrade Solutions,Bangladesh,6109,3,0.8,12
+B142,TradeAxis Corp,Bangladesh,6109,3,0.7,11
+B143,Meridian Trade Corp,Bangladesh,6109,3,0.66,15
+B144,Atlas Trade Group,Bangladesh,6109,3,0.81,13
+B145,BridgeLine Commerce,Bangladesh,6109,3,0.83,11
+B146,BlueRoute Imports,Bangladesh,6109,3,0.84,13
+B147,GlobalEdge Commerce,Bangladesh,6109,3,0.74,14
+B148,CoreLink Commerce,Bangladesh,6109,3,0.72,20
+B149,Polaris Commerce,Bangladesh,6109,3,0.86,10
+B150,Axis Import Export,Bangladesh,6109,3,0.78,14
+B151,AlphaBridge Trading,Bangladesh,6109,3,0.75,20
+B152,TradeFlow International,Bangladesh,6109,3,0.7,10
+B153,Harbor Global Traders,Bangladesh,6109,3,0.72,17
+B154,CrestWave Imports,Bangladesh,6109,3,0.84,5
+B155,GlobalTrade Corp,Bangladesh,6109,3,0.65,5
+B156,GoldLeaf Imports,Bangladesh,6109,3,0.9,8
+B157,BridgePoint Imports,Bangladesh,6109,3,0.78,13
+B158,CrossWay Traders,Bangladesh,6109,3,0.95,19
+B159,CrestWave Imports,Bangladesh,6109,3,0.94,4
+B160,TradeSphere Ltd,Bangladesh,6109,3,0.91,10
+B161,AlphaBridge Trading,Bangladesh,6109,3,0.66,13
+B162,GlobalTrack Traders,Bangladesh,6109,3,0.91,19
+B163,GoldenBridge Imports,Bangladesh,6109,3,0.89,18
+B164,Legacy Import Co,Bangladesh,6109,3,0.84,16
+B165,OmniTrade Solutions,Bangladesh,6109,3,0.77,17
+B166,GlobalEdge Commerce,Bangladesh,6109,3,0.7,5
+B167,BlueWave Commerce,Bangladesh,6109,3,0.9,8
+B168,Apex Trading Co,Germany,6109,7,0.86,12
+B169,PrimeGate Traders,Germany,6109,7,0.88,8
+B170,Keystone Merchants,Germany,6109,7,0.94,3
+B171,SilkRoute Traders,Germany,6109,7,0.78,3
+B172,CoreLink Commerce,Germany,6109,7,0.65,11
+B173,MetroLink Commerce,Germany,6109,7,0.85,13
+B174,SummitLine Merchants,Germany,6109,7,0.68,17
+B175,Polaris Commerce,Germany,6109,7,0.67,9
+B176,Pioneer Imports,Germany,6109,7,0.82,7
+B177,Universal Merchants,Germany,6109,7,0.75,16
+B178,Meridian Trade Corp,Germany,6109,7,0.82,20
+B179,Vanguard Traders,Germany,6109,7,0.7,17
+B180,Northway Global,Germany,6109,7,0.88,15
+B181,TradeSphere Ltd,Germany,6109,7,0.85,4
+B182,WorldLink Commerce,Germany,6109,7,0.86,17
+B183,BridgeLine Commerce,Germany,6109,7,0.66,6
+B184,HorizonGate Imports,Germany,6109,7,0.89,17
+B185,MetroLink Commerce,Germany,6109,7,0.94,7
+B186,SupplyLine Global,Germany,6109,7,0.79,20
+B187,BridgePoint Imports,Germany,6109,7,0.94,5
+B188,Bridgeway Imports,Germany,6109,7,0.93,14
+B189,MarketLine Global,Germany,6109,7,0.82,11
+B190,BluePeak Imports,Germany,6109,7,0.79,13
+B191,IronGate Imports,Germany,6109,7,0.78,5
+B192,ClearPath Imports,Germany,6109,7,0.89,14
+B193,AtlasBridge Commerce,Germany,6109,7,0.86,13
+B194,GlobalSpan Traders,Germany,6109,7,0.84,8
+B195,CargoPoint Imports,Germany,6109,7,0.73,20
+B196,SilkRoute Traders,Germany,6109,7,0.8,19
+B197,AtlasWay Imports,Germany,6109,7,0.72,14
+B198,Crown Global Trading,Germany,6109,7,0.85,8
+B199,Vanguard Traders,Germany,6109,7,0.79,13
+B200,CargoPoint Imports,Germany,6109,7,0.82,11
+B201,TradeCraft Global,Germany,6109,7,0.84,12
+B202,Vertex Importers,Germany,6109,7,0.79,20
+B203,BlueWave Commerce,Germany,6109,7,0.94,9
+B204,Zenith Imports,Germany,6109,7,0.72,8
+B205,Coastline Commerce,Germany,6109,7,0.69,4
+B206,Beacon Trade Corp,Germany,6109,7,0.85,15
+B207,CoreLink Commerce,Germany,6109,7,0.86,20
+B208,Nova Trade Solutions,Germany,6109,7,0.68,8
+B209,Harbor Global Traders,Germany,6109,7,0.69,20
+B210,VentureTrade Corp,Germany,6109,7,0.95,15
+B211,CrossWay Traders,Germany,6109,7,0.9,20
+B212,TradeAxis Corp,Germany,6109,7,0.93,16
+B213,Nova Trade Solutions,Germany,6109,7,0.89,19
+B214,EverRise Trading,Germany,6109,7,0.72,8
+B215,Axis Import Export,Germany,6109,7,0.71,4
+B216,TradeNest Global,Germany,6109,7,0.76,6
+B217,Skyline Trading Group,Germany,6109,7,0.76,7
+B218,Axis Import Export,Germany,6109,7,0.74,4
+B219,GlobalTrack Traders,Germany,6109,7,0.75,20
+B220,MarketBridge Global,Germany,6109,7,0.72,15
+B221,WorldPrime Traders,Germany,6109,7,0.7,15
+B222,Alliance Trade House,Germany,6109,7,0.67,16
+B223,BluePeak Imports,Germany,6109,7,0.88,13
+B224,GlobalTrack Traders,Germany,6109,7,0.7,6
+B225,PrimeGate Traders,Germany,6109,7,0.66,7
+B226,CrestPoint Commerce,Germany,6109,7,0.71,11
+B227,OmniTrade Solutions,Germany,6109,7,0.75,14
+B228,Crown Global Trading,Germany,6109,7,0.81,15
+B229,MarketBridge Global,Germany,6109,7,0.71,17
+B230,EverRise Trading,Germany,6109,7,0.77,15
+B231,PrimeGate Traders,Germany,6109,7,0.84,18
+B232,Apex Trading Co,Germany,6109,7,0.86,4
+B233,BluePeak Imports,Germany,6109,7,0.82,4
+B234,Metro Import Co,Germany,6109,7,0.7,6
+B235,PrimeWorld Commerce,Germany,6109,7,0.74,3
+B236,OpenGate Traders,Germany,6109,7,0.66,13
+B237,GlobalTrade Corp,Germany,6109,7,0.9,11
+B238,GoldenBridge Imports,Germany,6109,7,0.8,12
+B239,SummitBridge Imports,Germany,6109,7,0.69,4
+B240,CrestWave Imports,Germany,6109,7,0.69,13
+B241,MarketBridge Global,Germany,6109,7,0.87,3
+B242,TradeNova International,Germany,6109,7,0.72,8
+B243,TradeCraft Global,Germany,6109,7,0.72,15
+B244,TransWorld Imports,Germany,6109,7,0.89,19
+B245,OpenSea Commerce,Germany,6109,7,0.87,6
+B246,Infinity Global Ltd,Germany,6109,7,0.68,9
+B247,WorldPrime Traders,Germany,6109,7,0.89,5
+B248,Pioneer Imports,Germany,6109,7,0.66,17
+B249,MetroLink Commerce,Germany,6109,7,0.82,17
+B250,TradeSphere Ltd,Germany,6109,7,0.87,14
+B251,OpenSea Commerce,Germany,6109,7,0.91,11
+B252,SummitLine Merchants,Germany,6109,7,0.8,17
+B253,SupplyLine Global,Germany,6109,7,0.87,11
+B254,Alliance Trade House,Germany,6109,7,0.77,4
+B255,Continental Merchants,Germany,6109,7,0.89,6
+B256,BlueAnchor Commerce,Germany,6109,7,0.88,18
+B257,AtlasBridge Commerce,Germany,6109,7,0.87,12
+B258,AlphaBridge Trading,Germany,6109,7,0.71,15
+B259,Infinity Global Ltd,Germany,6109,7,0.66,16
+B260,Harbor Global Traders,Germany,6109,7,0.94,4
+B261,Northway Global,Germany,6109,7,0.8,12
+B262,Bridgeway Imports,Germany,6109,7,0.83,12
+B263,TradeVista Solutions,Germany,6109,7,0.92,17
+B264,Vertex Importers,Germany,6109,7,0.86,11
+B265,SilverLine Trading,Germany,6109,7,0.86,20
+B266,IronGate Imports,Germany,6109,7,0.69,18
+B267,GlobalTrack Traders,Germany,6109,7,0.81,20
+B268,TransWorld Imports,Germany,6109,7,0.78,15
+B269,VentureTrade Corp,Germany,6109,7,0.88,6
+B270,Atlas Trade Group,Germany,6109,7,0.87,7
+B271,BridgePoint Imports,Germany,6109,7,0.86,15
+B272,Union Global Traders,Germany,6109,7,0.8,14
+B273,TrueWave Commerce,Germany,6109,7,0.71,16
+B274,Gateway Global Imports,Germany,6109,7,0.73,10
+B275,Sterling Trade Solutions,Germany,6109,7,0.89,16
+B276,ClearPath Imports,Germany,6109,7,0.78,8
+B277,NorthStar Imports,Germany,6109,7,0.91,18
+B278,BlueAnchor Commerce,Germany,6109,7,0.81,9
+B279,Apex Trading Co,Germany,6109,7,0.81,9
+B280,Coastline Commerce,Germany,6109,7,0.68,6
+B281,AlphaBridge Trading,Germany,6109,7,0.72,16
+B282,OpenGate Traders,Germany,6109,7,0.68,7
+B283,CrossBorder Commerce,Germany,6109,7,0.86,20
+B284,GlobalMark Traders,Germany,6109,7,0.81,8
+B285,GlobalReach Traders,Germany,6109,7,0.86,15
+B286,HorizonLine Imports,Germany,6109,7,0.93,9
+B287,Apex Trading Co,Germany,6109,7,0.71,13
+B288,GlobalMark Traders,Germany,6109,7,0.75,6
+B289,Atlas Trade Group,Germany,6109,7,0.83,13
+B290,BluePeak Imports,Germany,6109,7,0.91,3
+B291,PrimeRoute Traders,Germany,6109,7,0.77,8
+B292,Vanguard Traders,Germany,6109,7,0.92,14
+B293,AtlasWay Imports,Germany,6109,7,0.75,8
+B294,BlueAnchor Commerce,Germany,6109,7,0.75,11
+B295,OpenSea Commerce,Germany,6109,7,0.83,12
+B296,BlueAnchor Commerce,Germany,6109,7,0.73,4
+B297,PrimeRoute Traders,Germany,6109,7,0.95,20
+B298,Skyline Trading Group,Germany,6109,7,0.86,3
+B299,PrimeWorld Commerce,Germany,6109,7,0.87,3
+B300,TradeFlow International,Germany,6109,7,0.83,19
+B301,PrimeWorld Commerce,Germany,6109,7,0.92,20
+B302,NorthStar Imports,Germany,6109,7,0.82,8
+B303,GlobalReach Traders,Germany,6109,7,0.66,14
+B304,PrimeWorld Commerce,Germany,6109,7,0.8,12
+B305,Summit Global Trading,Germany,6109,7,0.93,12
+B306,GoldenBridge Imports,Germany,6109,7,0.89,17
+B307,NorthStar Imports,Germany,6109,7,0.91,19
+B308,HarborPoint Imports,Germany,6109,7,0.75,8
+B309,CrestWave Imports,Germany,6109,7,0.66,11
+B310,BlueRoute Imports,Germany,6109,7,0.94,19
+B311,Universal Merchants,Germany,6109,7,0.85,8
+B312,IronGate Imports,Germany,6109,7,0.82,12
+B313,CrossBorder Commerce,Germany,6109,7,0.84,18
+B314,GoldLeaf Imports,Germany,6109,7,0.77,12
+B315,BlueRoute Imports,Germany,6109,7,0.77,20
+B316,AlphaBridge Trading,Germany,6109,7,0.72,20
+B317,CrossBorder Commerce,USA,6109,7,0.69,6
+B318,PrimeRoute Traders,USA,6109,7,0.88,18
+B319,Union Global Traders,USA,6109,7,0.92,11
+B320,AlphaBridge Trading,USA,6109,7,0.86,5
+B321,SilkRoute Traders,USA,6109,7,0.93,5
+B322,IronGate Imports,USA,6109,7,0.87,20
+B323,GlobalTrade Corp,USA,6109,7,0.82,13
+B324,CoreLink Commerce,USA,6109,7,0.77,3
+B325,TradeFlow International,USA,6109,7,0.91,6
+B326,SummitBridge Imports,USA,6109,7,0.7,3
+B327,GlobalEdge Commerce,USA,6109,7,0.82,13
+B328,Nova Trade Solutions,USA,6109,7,0.87,12
+B329,GlobalReach Traders,USA,6109,7,0.73,18
+B330,Vertex Importers,USA,6109,7,0.82,9
+B331,CrossWay Traders,USA,6109,7,0.69,17
+B332,HorizonLine Imports,USA,6109,7,0.79,15
+B333,Vanguard Traders,USA,6109,7,0.81,5
+B334,Union Global Traders,USA,6109,7,0.8,6
+B335,VentureTrade Corp,USA,6109,7,0.86,20
+B336,PrimeRoute Traders,USA,6109,7,0.68,7
+B337,Keystone Merchants,USA,6109,7,0.82,11
+B338,Coastline Commerce,USA,6109,7,0.86,11
+B339,Polaris Commerce,USA,6109,7,0.7,13
+B340,HarborPoint Imports,USA,6109,7,0.79,17
+B341,TradeSphere Ltd,USA,6109,7,0.94,10
+B342,TradeNova International,USA,6109,7,0.68,14
+B343,Apex Trading Co,USA,6109,7,0.86,9
+B344,MarketLine Global,USA,6109,7,0.87,15
+B345,TrueNorth Trading,USA,6109,7,0.9,14
+B346,CrossWay Traders,USA,6109,7,0.85,3
+B347,OpenSea Commerce,USA,6109,7,0.87,17
+B348,GoldLeaf Imports,USA,6109,7,0.67,3
+B349,Union Global Traders,USA,6109,7,0.66,6
+B350,TradeSphere Ltd,USA,6109,7,0.82,16
+B351,SilkRoute Traders,USA,6109,7,0.91,12
+B352,Harbor Global Traders,USA,6109,7,0.79,7
+B353,OmniTrade Solutions,USA,6109,7,0.84,18
+B354,BridgePoint Imports,USA,6109,7,0.66,6
+B355,Horizon Merchants,USA,6109,7,0.9,3
+B356,CrestPoint Commerce,USA,6109,7,0.74,5
+B357,TradeFront Solutions,USA,6109,7,0.85,5
+B358,CoreLink Commerce,USA,6109,7,0.87,5
+B359,Crown Global Trading,USA,6109,7,0.66,10
+B360,Beacon Trade Corp,USA,6109,7,0.67,3
+B361,AtlasBridge Commerce,USA,6109,7,0.93,20
+B362,HorizonGate Imports,USA,6109,7,0.95,8
+B363,OceanGate Imports,USA,6109,7,0.74,8
+B364,Polaris Commerce,USA,6109,7,0.89,19
+B365,TransWorld Imports,USA,6109,7,0.75,5
+B366,CoreLink Commerce,USA,6109,7,0.81,16
+B367,UnityGate Trading,USA,6109,7,0.7,14
+B368,NorthStar Imports,USA,6109,7,0.69,4
+B369,Bridgeway Imports,USA,6109,7,0.93,12
+B370,SilverLine Trading,USA,6109,7,0.81,10
+B371,Polaris Commerce,USA,6109,7,0.93,5
+B372,Legacy Import Co,USA,6109,7,0.79,19
+B373,TradeAxis Corp,USA,6109,7,0.68,17
+B374,AtlasWay Imports,USA,6109,7,0.78,10
+B375,SupplyLine Global,USA,6109,7,0.7,3
+B376,NorthStar Imports,USA,6109,7,0.67,18
+B377,PrimeWorld Commerce,USA,6109,7,0.76,20
+B378,GoldenBridge Imports,USA,6109,7,0.79,3
+B379,AlphaBridge Trading,USA,6109,7,0.76,4
+B380,GlobalTrade Corp,USA,6109,7,0.92,7
+B381,TrueNorth Trading,USA,6109,7,0.84,13
+B382,CoreLink Commerce,USA,6109,7,0.84,3
+B383,CrestPoint Commerce,USA,6109,7,0.83,9
+B384,SupplyLine Global,USA,6109,7,0.85,12
+B385,Continental Merchants,USA,6109,7,0.85,5
+B386,TradeAxis Corp,USA,6109,7,0.86,14
+B387,WorldAxis Traders,USA,6109,7,0.76,7
+B388,Unity Trade House,USA,6109,7,0.92,7
+B389,GlobalSpan Traders,USA,6109,7,0.86,6
+B390,Starline Imports,USA,6109,7,0.82,8
+B391,EverRise Trading,USA,6109,7,0.8,9
+B392,CoreLink Commerce,USA,6109,7,0.77,8
+B393,OceanGate Imports,USA,6109,7,0.74,14
+B394,MarketBridge Global,USA,6109,7,0.73,10
+B395,Apex Trading Co,USA,6109,7,0.76,19
+B396,Frontier Trade Group,USA,6109,7,0.81,20
+B397,Continental Merchants,USA,6109,7,0.81,5
+B398,TradeNest Global,USA,6109,7,0.84,11
+B399,Prime Imports Ltd,USA,6109,7,0.69,9
+B400,PrimeRoute Traders,USA,6109,7,0.74,17
+B401,OmniTrade Solutions,USA,6109,7,0.68,10
+B402,Union Global Traders,USA,6109,7,0.88,3
+B403,TradeNova International,USA,6109,7,0.65,19
+B404,BlueWave Commerce,USA,6109,7,0.73,16
+B405,NorthStar Imports,USA,6109,7,0.73,3
+B406,TransWorld Imports,USA,6109,7,0.85,8
+B407,Gateway Global Imports,USA,6109,7,0.84,11
+B408,HarborPoint Imports,USA,6109,7,0.89,18
+B409,Frontier Trade Group,USA,6109,7,0.94,7
+B410,EastWest Commerce,USA,6109,7,0.67,18
+B411,WorldLink Commerce,USA,6109,7,0.79,5
+B412,PioneerGate Commerce,USA,6109,7,0.83,9
+B413,GlobalSpan Traders,USA,6109,7,0.95,16
+B414,TradeHub International,USA,6109,7,0.83,16
+B415,Atlas Trade Group,USA,6109,7,0.85,4
+B416,Northway Global,USA,6109,7,0.65,7
+B417,PrimeWorld Commerce,USA,6109,7,0.71,11
+B418,SupplyLine Global,USA,6109,7,0.71,5
+B419,Sterling Trade Solutions,USA,6109,7,0.91,7
+B420,PrimeGate Traders,USA,6109,7,0.77,9
+B421,SummitBridge Imports,USA,6109,7,0.82,18
+B422,Beacon Trade Corp,USA,6109,7,0.95,15
+B423,PrimeWorld Commerce,USA,6109,7,0.76,15
+B424,CrossBorder Commerce,USA,6109,7,0.91,5
+B425,TradeWorks Global,USA,6109,7,0.83,15
+B426,Axis Import Export,USA,6109,7,0.72,20
+B427,TradeVista Solutions,USA,6109,7,0.72,12
+B428,SummitBridge Imports,USA,6109,7,0.94,9
+B429,WorldPrime Traders,USA,6109,7,0.84,9
+B430,MarketBridge Global,USA,6109,7,0.83,14
+B431,Bridgeway Imports,USA,6109,7,0.95,14
+B432,WorldAxis Traders,USA,6109,7,0.72,3
+B433,Meridian Trade Corp,USA,6109,7,0.95,17
+B434,Skyline Trading Group,USA,6109,7,0.81,14
+B435,Skyline Trading Group,USA,6109,7,0.92,7
+B436,MarketBridge Global,USA,6109,7,0.93,19
+B437,Beacon Trade Corp,USA,6109,7,0.91,13
+B438,GoldenBridge Imports,USA,6109,7,0.8,13
+B439,CoreLink Commerce,USA,6109,7,0.69,8
+B440,PrimeGate Traders,USA,6109,7,0.87,12
+B441,TradeSphere Ltd,USA,6109,7,0.87,3
+B442,GoldenBridge Imports,USA,6109,7,0.94,7
+B443,TradeAxis Corp,USA,6109,7,0.85,18
+B444,TradeHub International,USA,6109,7,0.74,10
+B445,Meridian Trade Corp,USA,6109,7,0.8,4
+B446,Skyline Trading Group,USA,6109,7,0.89,10
+B447,PrimeGate Traders,USA,6109,7,0.69,13
+B448,Beacon Trade Corp,USA,6109,7,0.85,4
+B449,TradeFlow International,USA,6109,7,0.68,15
+B450,TradeWorks Global,USA,6109,7,0.78,20
+B451,PrimeWorld Commerce,USA,6109,7,0.81,20
+B452,Beacon Trade Corp,USA,6109,7,0.93,13
+B453,Crown Global Trading,USA,6109,7,0.76,3
+B454,BlueRoute Imports,USA,6109,7,0.94,15
+B455,TradeNest Global,USA,6109,7,0.73,19
+B456,PrimeGate Traders,USA,6109,7,0.81,15
+B457,SummitBridge Imports,USA,6109,7,0.89,12
+B458,GlobalTrade Corp,USA,6109,7,0.73,7
+B459,WorldPrime Traders,USA,6109,7,0.8,17
+B460,Pioneer Imports,USA,6109,7,0.83,9
+B461,WorldLink Commerce,USA,6109,7,0.81,4
+B462,BridgeLine Commerce,USA,6109,7,0.95,12
+B463,WorldPrime Traders,USA,6109,7,0.72,18
+B464,Unity Trade House,USA,6109,7,0.85,6
+B465,TradeNest Global,USA,6109,7,0.73,15
+B466,TrueWave Commerce,USA,6109,7,0.74,9
+B467,Gateway Global Imports,USA,6109,7,0.92,4
+B468,MetroLink Commerce,USA,6109,7,0.88,15
+B469,PrimeWorld Commerce,USA,6109,7,0.95,20
+B470,WorldPrime Traders,USA,6109,7,0.8,4
+B471,GlobalMark Traders,USA,6109,7,0.77,19
+B472,Vertex Importers,United Arab Emirates,6109,7,0.9,5
+B473,CrestPoint Commerce,United Arab Emirates,6109,7,0.86,12
+B474,BlueAnchor Commerce,United Arab Emirates,6109,7,0.94,10
+B475,BlueWave Commerce,United Arab Emirates,6109,7,0.9,8
+B476,OmniTrade Solutions,United Arab Emirates,6109,7,0.95,15
+B477,Polaris Commerce,United Arab Emirates,6109,7,0.83,4
+B478,Skyline Trading Group,United Arab Emirates,6109,7,0.68,9
+B479,Keystone Merchants,United Arab Emirates,6109,7,0.75,17
+B480,Meridian Trade Corp,United Arab Emirates,6109,7,0.9,13
+B481,TrueWave Commerce,United Arab Emirates,6109,7,0.9,3
+B482,SilkRoute Traders,United Arab Emirates,6109,7,0.84,14
+B483,BluePeak Imports,United Arab Emirates,6109,7,0.87,3
+B484,Continental Merchants,United Arab Emirates,6109,7,0.85,4
+B485,CoreLink Commerce,United Arab Emirates,6109,7,0.68,7
+B486,TradeFront Solutions,United Arab Emirates,6109,7,0.67,18
+B487,AtlasWay Imports,United Arab Emirates,6109,7,0.91,13
+B488,CoreLink Commerce,United Arab Emirates,6109,7,0.88,4
+B489,OpenGate Traders,United Arab Emirates,6109,7,0.74,6
+B490,SummitLine Merchants,United Arab Emirates,6109,7,0.66,6
+B491,HarborPoint Imports,United Arab Emirates,6109,7,0.79,9
+B492,NorthStar Imports,United Arab Emirates,6109,7,0.82,17
+B493,PrimeGate Traders,United Arab Emirates,6109,7,0.89,8
+B494,SilkRoute Traders,United Arab Emirates,6109,7,0.8,6
+B495,TradeVista Solutions,United Arab Emirates,6109,7,0.82,9
+B496,SummitLine Merchants,United Arab Emirates,6109,7,0.79,3
+B497,EastWest Commerce,United Arab Emirates,6109,7,0.73,13
+B498,OceanGate Imports,United Arab Emirates,6109,7,0.87,12
+B499,Summit Global Trading,United Arab Emirates,6109,7,0.72,11
+B500,TradeCraft Global,United Arab Emirates,6109,7,0.87,5
+B501,TradeFront Solutions,United Arab Emirates,6109,7,0.71,19
+B502,Alliance Trade House,United Arab Emirates,6109,7,0.77,11
+B503,SummitLine Merchants,United Arab Emirates,6109,7,0.82,11
+B504,MarketLine Global,United Arab Emirates,6109,7,0.88,6
+B505,OmniTrade Solutions,United Arab Emirates,6109,7,0.79,17
+B506,Universal Merchants,United Arab Emirates,6109,7,0.92,7
+B507,OpenGate Traders,United Arab Emirates,6109,7,0.69,5
+B508,CrossBorder Commerce,United Arab Emirates,6109,7,0.65,8
+B509,TerraNova Trading,United Arab Emirates,6109,7,0.77,8
+B510,Harbor Global Traders,United Arab Emirates,6109,7,0.76,15
+B511,Union Global Traders,United Arab Emirates,6109,7,0.66,15
+B512,GlobalTrade Corp,United Arab Emirates,6109,7,0.78,15
+B513,SilkRoute Traders,United Arab Emirates,6109,7,0.92,19
+B514,PrimeRoute Traders,United Arab Emirates,6109,7,0.84,3
+B515,NorthStar Imports,United Arab Emirates,6109,7,0.84,14
+B516,Sterling Trade Solutions,United Arab Emirates,6109,7,0.73,12
+B517,GlobalTrade Corp,United Arab Emirates,6109,7,0.78,9
+B518,CrestPoint Commerce,United Arab Emirates,6109,7,0.88,20
+B519,Universal Merchants,United Arab Emirates,6109,7,0.85,15
+B520,HarborPoint Imports,United Arab Emirates,6109,7,0.71,7
+B521,Summit Global Trading,United Arab Emirates,6109,7,0.76,18
+B522,CrestPoint Commerce,United Arab Emirates,6109,7,0.78,16
+B523,BlueWave Commerce,United Arab Emirates,6109,7,0.8,20
+B524,BlueRoute Imports,United Arab Emirates,6109,7,0.85,10
+B525,Unity Trade House,United Arab Emirates,6109,7,0.71,12
+B526,EastWest Commerce,United Arab Emirates,6109,7,0.69,17
+B527,WorldLink Commerce,United Arab Emirates,6109,7,0.79,5
+B528,Gateway Global Imports,United Arab Emirates,6109,7,0.88,10
+B529,CoreLink Commerce,United Arab Emirates,6109,7,0.74,11
+B530,Harbor Global Traders,United Arab Emirates,6109,7,0.79,5
+B531,Continental Merchants,United Arab Emirates,6109,7,0.88,17
+B532,PrimeRoute Traders,United Arab Emirates,6109,7,0.74,13
+B533,Frontier Trade Group,United Arab Emirates,6109,7,0.83,12
+B534,PrimeGate Traders,United Arab Emirates,6109,7,0.87,15
+B535,SummitBridge Imports,United Arab Emirates,6109,7,0.86,17
+B536,SupplyLine Global,United Arab Emirates,6109,7,0.93,16
+B537,CargoPoint Imports,United Arab Emirates,6109,7,0.88,9
+B538,BlueAnchor Commerce,United Arab Emirates,6109,7,0.92,15
+B539,PrimeWorld Commerce,United Arab Emirates,6109,7,0.75,4
+B540,HorizonLine Imports,United Arab Emirates,6109,7,0.75,16
+B541,Polaris Commerce,United Arab Emirates,6109,7,0.92,6
+B542,AtlasWay Imports,United Arab Emirates,6109,7,0.88,15
+B543,Vanguard Traders,United Arab Emirates,6109,7,0.84,9
+B544,NorthStar Imports,United Arab Emirates,6109,7,0.93,16
+B545,Unity Trade House,United Arab Emirates,6109,7,0.91,7
+B546,AtlasWay Imports,United Arab Emirates,6109,7,0.76,6
+B547,Vertex Importers,United Arab Emirates,6109,7,0.92,5
+B548,HorizonGate Imports,United Arab Emirates,6109,7,0.86,20
+B549,GlobalTrade Corp,United Arab Emirates,6109,7,0.71,16
+B550,TrueNorth Trading,United Arab Emirates,6109,7,0.7,10
+B551,TradeSphere Ltd,United Arab Emirates,6109,7,0.73,20
+B552,Prime Imports Ltd,United Arab Emirates,6109,7,0.93,4
+B553,Summit Global Trading,United Arab Emirates,6109,7,0.9,17
+B554,TradeSphere Ltd,United Arab Emirates,6109,7,0.68,7
+B555,Harbor Global Traders,United Arab Emirates,6109,7,0.85,20
+B556,Bridgeway Imports,United Arab Emirates,6109,7,0.75,11
+B557,Harbor Global Traders,United Arab Emirates,6109,7,0.7,16
+B558,Prime Imports Ltd,United Arab Emirates,6109,7,0.76,9
+B559,OpenGate Traders,United Arab Emirates,6109,7,0.8,18
+B560,GlobalMark Traders,United Arab Emirates,6109,7,0.83,7
+B561,GlobalTrade Corp,United Arab Emirates,6109,7,0.73,12
+B562,TradeWorks Global,United Arab Emirates,6109,7,0.88,11
+B563,HorizonLine Imports,United Arab Emirates,6109,7,0.78,16
+B564,Atlas Trade Group,United Arab Emirates,6109,7,0.83,17
+B565,PrimeWorld Commerce,United Arab Emirates,6109,7,0.68,8
+B566,SilkRoute Traders,United Arab Emirates,6109,7,0.92,6
+B567,IronGate Imports,United Arab Emirates,6109,7,0.9,20
+B568,Pioneer Imports,United Arab Emirates,6109,7,0.81,10
+B569,MetroLink Commerce,United Arab Emirates,6109,7,0.94,3
+B570,ClearPath Imports,United Arab Emirates,6109,7,0.68,17
+B571,TransWorld Imports,United Arab Emirates,6109,7,0.78,8
+B572,Continental Merchants,United Arab Emirates,6109,7,0.68,20
+B573,GlobalTrack Traders,United Arab Emirates,6109,7,0.85,9
+B574,SilverLine Trading,United Arab Emirates,6109,7,0.76,19
+B575,TradeWorks Global,United Arab Emirates,6109,7,0.84,18
+B576,AtlasWay Imports,United Arab Emirates,6109,7,0.83,5
+B577,TradeHub International,United Arab Emirates,6109,7,0.73,8
+B578,HorizonLine Imports,United Arab Emirates,6109,7,0.75,20
+B579,Skyline Trading Group,United Arab Emirates,6109,7,0.77,18
+B580,Alliance Trade House,United Arab Emirates,6109,7,0.76,10
+B581,EastWest Commerce,United Arab Emirates,6109,7,0.79,12
+B582,Union Global Traders,United Arab Emirates,6109,7,0.67,16
+B583,NorthStar Imports,United Arab Emirates,6109,7,0.72,7
+B584,CrossWay Traders,United Arab Emirates,6109,7,0.72,16
+B585,Axis Import Export,United Arab Emirates,6109,7,0.66,9
+B586,Unity Trade House,United Arab Emirates,6109,7,0.66,18
+B587,TradeNest Global,United Arab Emirates,6109,7,0.7,5
+B588,SilverLine Trading,United Arab Emirates,6109,7,0.72,11
+B589,CrossWay Traders,United Arab Emirates,6109,7,0.83,5
+B590,WorldAxis Traders,United Arab Emirates,6109,7,0.67,14
+B591,Coastline Commerce,United Arab Emirates,6109,7,0.82,20
+B592,MarketBridge Global,United Arab Emirates,6109,7,0.78,15
